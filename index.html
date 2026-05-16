@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>属性人生 · 修炼系统</title>
+  
+  <!-- PWA 必备：manifest 和主题色 -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d0f14">
+  
+  <style>
+    /* 所有样式和之前完全一样，此处省略，请把之前我给的 style 全部粘贴在这里 */
+    /* 为了简洁，下面只放关键结构，实际使用时请用完整版 */
+  </style>
+</head>
+<body>
+  <!-- 页面结构完全相同，省略，请使用之前完整版 -->
+  <script>
+    // 注册 service worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').then(reg => {
+          console.log('SW registered');
+        }).catch(err => console.log('SW reg failed', err));
+      });
+    }
+
+    // 之后是之前的全部游戏逻辑，省略，请完整复制
+  </script>
+</body>
+</html>
